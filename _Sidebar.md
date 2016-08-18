@@ -1,4 +1,4 @@
-Blazer
+[[Blazer]]
 Namesets
 Word stores
 Monitors
