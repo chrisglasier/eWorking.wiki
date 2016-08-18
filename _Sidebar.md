@@ -1,3 +1,4 @@
+[[Home]]
 [[Blazer]]
 Namesets
 Word stores
