@@ -1,2 +1,7 @@
-I think it worth repeating the Readme:
+Blazer
+Namesets
+Word stores
+Monitors
+Libraries
+Products
 
