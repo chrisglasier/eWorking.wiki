@@ -28,7 +28,7 @@ Another is for crosslinking. A example grouping set is shown at Hotel Project > 
 
 }
 
-Monitors >>
+Namesets >>
 
 
 
