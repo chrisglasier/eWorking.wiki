@@ -6,6 +6,8 @@ The name blazer comes from Vannevar Bush's vision of a "new profession of trail 
 
 eWorking relies on blazers just as personal computing relied on DOS to get established. DOS manages digital files; blazers create and manage digital objects; both are pretty mundane. So now I want to really open up the more inspiring interaction between blazers, libraries, monitors, namesets, products and word stores introduced by the examples here. I think I've done enough amateur coding to pass on the ideas to experts to work their magic.
 
+I recommend you download the Starter release from https://github.com/chrisglasier/eWorking/releases so that you can work the examples whilst reading the wiki. Creating a desktop shortcut (there's an icon in the blazer folder) will allow you to show/hide windows (blazer's always-on-top has been set to false).
+
 [[Blazer]] >>
 
 
