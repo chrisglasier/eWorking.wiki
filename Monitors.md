@@ -20,15 +20,12 @@ A monitor needs to be set up with the blazer to marry the nameset with a JavaScr
 
 Three.js can provides a bounding box to encapsulate models that have been created and positioned. This takes out all the matrix calculation headaches. The box display itself is not important but the information it provides is passed up the nameset hierarchy to fill out the design from bottom up. Everything is elastic. Now a new breed of coders can think about what happens programmatically when the fully loaded design does not fit on the site, how to add floors, set priorities for different spaces and so on so that the monitor can display the options.
 
-**Multi monitors and other thoughts**
+**Multi monitors, remote locations and smartphones**
 
 A blazer can open and support multiple monitors on multiple screens. Settings are saved for different configurations. I always think about operating theatres at this point.
 
 ![theatre](https://cloud.githubusercontent.com/assets/19796713/17828572/52149a6a-66c8-11e6-83c6-4f3772ebc3e9.jpg)
 
-
-The blazer itself might be developed for use on smart phones, so that,for example, operatives on building sites can receive instructions, log completion of work and even get paid.
-
-
+The blazer itself might be developed for use on smartphones, so that, for example, operatives on building sites can receive instructions, log completion of work and even get paid. 
 
 [[Libraries]] >>
