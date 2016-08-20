@@ -1,8 +1,8 @@
-[[Home]]
-[[Blazer]]
-[[Namesets]]
-[[Word stores]]
-[[Monitors]]
-[[Libraries]]
+[[Home]] | 
+[[Blazer]] | 
+[[Namesets]] | 
+[[Word stores]] | 
+[[Monitors]] | 
+[[Libraries]] | 
 [[Products]]
 
