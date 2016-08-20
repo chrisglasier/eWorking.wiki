@@ -1,3 +1,13 @@
 << [[Monitors]]
 
+I have used jquery for both the blazer and monitors. I am not sure whether it is entirely necessary. Phaps the blazer should have an alternative plain JavaScript version.
+
+But for 3D, 3D and animation I find Threejs to be most suitable. There are many spectacular examples on their website, but I like this one as it demonstrates its capacity to handle aspects of real life. 
+
+<img width="395" alt="threejs" src="https://cloud.githubusercontent.com/assets/19796713/17828651/c7eee856-66ca-11e6-83e7-2287a7d51a89.png">
+
+They will be a need for software to generate traditional documentation like spreadsheets and purchase orders but maybe eWorking renders paper-like solutions as obsolete as this:
+
+![credit_card_swiper](https://cloud.githubusercontent.com/assets/19796713/17828785/f9f0bdea-66cd-11e6-9bf3-79038013a73c.jpg)
+
 [[Products]] >>
