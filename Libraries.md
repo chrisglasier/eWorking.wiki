@@ -1,8 +1,8 @@
 << [[Monitors]]
 
-I have used jquery for both the blazer and monitors. I am not sure whether it is entirely necessary. Phaps the blazer should have an alternative plain JavaScript version.
+I have used jquery for both the blazer and monitors. I am not sure whether it is entirely necessary. Perhaps the blazer should have an alternative plain JavaScript version.
 
-But for 2D, 3D and animation I find Threejs to be most suitable. There are many spectacular examples on their website, but I like this one as it demonstrates its capacity to handle aspects of real life. 
+For 2D, 3D and animation I find Threejs to be most suitable. There are many spectacular examples on their [website](http://threejs.org/examples/), but I like this one as it demonstrates its capacity to handle aspects of real life. 
 
 <img width="395" alt="threejs" src="https://cloud.githubusercontent.com/assets/19796713/17828651/c7eee856-66ca-11e6-83e7-2287a7d51a89.png">
 
