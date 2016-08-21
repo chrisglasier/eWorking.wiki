@@ -20,11 +20,11 @@ Another is for crosslinking. A example grouping set is shown at Hotel Project > 
 
 "window": {
 
-"resizable":true - can be resized to show more rows or more text in columns. Complications described in https://github.com/nwjs/nw.js/wiki/Preserve-window-state-between-sessions are avoided."show" has been
+"resizable":true - can be resized to show more rows or more text in columns. Complications described in https://github.com/nwjs/nw.js/wiki/Preserve-window-state-between-sessions are avoided.
 
-"always-on-top": false - easier to use when reading wiki or creating code
+"always-on-top": false - easier to use when reading wiki or creating code.
 		
-"show": true - to show any error messages prior to proper exception design
+"show": true - needed to show any error messages prior to proper exception design
 
 }
 
