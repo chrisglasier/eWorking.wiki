@@ -2,7 +2,7 @@
 
 **Three dimensional characteristics of information**
 
-Blazers handle this by moving information into focus rather than layering it. The trail at the top holds previous selections that break down a big idea into trails to its smallest parts - in the example: hotel to divan bed. Names previously selected as associated with the highlighted trail name (siblings) are displayed in the left slider. As the hotel idea is elaborated selection of Floors in the trail will display many floors as its children. Selecting another floor starts off on a new trail. The right slider shows various aspects of the active selection. Alternatively it can show previously selected associated names for onward trail navigation.
+Blazers handle this by moving information into focus rather than layering it. The trail at the top holds previous selections that create trails from a big idea to its smallest parts - in the example: hotel to divan bed. Siblings of the parent trail name are displayed in the left slider. The right slider either holds aspects or potential children of a selected sibling.
 
 **Menu**
 
