@@ -14,7 +14,7 @@ This is more inspiring than creating charts, graphs and other common visualizati
 
 **To start ...**
 
-A monitor needs to be set up with the blazer to marry the nameset with a JavaScript library such as Threejs(threejs.org). The monitor needs it own functionality, firstly to embed in the blazer what aspect values it needs to generate its scenes and models. It also needs to automatically react to changes made in the blazer and vice versa (e.g. click on the divan). The monitor may be totally remote so the blazer needs to be able to direct monitor functionality with imported devices - a pad for moving and rotating models for example.
+A monitor needs to be set up with the blazer to marry the nameset with a JavaScript library such as [Threejs](threejs.org). The monitor needs it own functionality, firstly to embed in the blazer what aspect values it needs to generate its scenes and models. It also needs to automatically react to changes made in the blazer and vice versa (e.g. click on the divan). The monitor may be totally remote so the blazer needs to be able to direct monitor functionality with imported devices - a pad for moving and rotating models for example.
 
 **Putting the machine to work**
 
