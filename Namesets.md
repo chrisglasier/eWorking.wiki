@@ -16,9 +16,9 @@ New objects created by the links manager automatically receive a new number labe
 
 Each also receives three identifiers: Type, Context and Label. 
 
-Type is basically for blazer/monitor direction. For example, links to a Grouping Type are used in generation of tabulated cells, documents, schedules, searches and such that have a commonality of type, rather than links to Assembly Type that combine to form definite entities that can be modelled and built. Grouping names are useful for managing navigation. 
+Type is basically for blazer/monitor direction. For example, links to a Grouping Type are used in generation of tabulated cells, documents, schedules, searches and such that have a commonality of type, rather than links to Assembly Type that combine to form definite entities that can be modelled and built. Groupings are useful for managing lists and navigation and Pivots offer simple reconfiguration for different tasks. 
 
-Context may have many uses including search and previously mentioned crosslinking. 
+Context may have many uses including search and crosslinking. 
 
 Labels can be anything considered useful; the default for clones is the Context name plus sequential number.
 
