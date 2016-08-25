@@ -4,7 +4,7 @@ In their own words:
 
 > NW.js (previously known as node-webkit) lets you call all Node.js modules directly from DOM and enables a new way of writing applications with all Web technologies.
 
-but here its use means more than that. It means blazers are part of the Internet, just as phones are part of telecommunications. Both work on or offline. 
+but here its use means more than that. It means blazers are part of the Internet, just as phones are part of telecommunications. Both work on or offline. Defining some task work and sending out to get an online reaction is not so different from taking a selfie and posting it on facebook.
 
 I have used jquery for both the blazer and monitors. I am not sure whether it is entirely necessary. Perhaps the blazer should have an alternative plain JavaScript version.
 
