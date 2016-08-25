@@ -1,5 +1,11 @@
 << [[Monitors]]
 
+In their own words:
+
+> NW.js (previously known as node-webkit) lets you call all Node.js modules directly from DOM and enables a new way of writing applications with all Web technologies.
+
+but here its use means more than that. It means blazers are part of the Internet, just as phones are part of telecommunications. Both work on or offline. 
+
 I have used jquery for both the blazer and monitors. I am not sure whether it is entirely necessary. Perhaps the blazer should have an alternative plain JavaScript version.
 
 For 2D, 3D and animation I find Threejs to be most suitable. There are many spectacular examples on their [website](http://threejs.org/examples/), but I like this one as it demonstrates its capacity to handle aspects of real life. 
