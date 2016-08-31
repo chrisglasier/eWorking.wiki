@@ -1,3 +1,5 @@
+**Topics**
+
 [[Home]] | 
 [[Blazer]] | 
 [[Namesets]] | 
@@ -5,4 +7,12 @@
 [[Monitors]] | 
 [[Libraries]] | 
 [[Products]]
+
+**Exercises**
+
+[[Way of working]]
+[[Criteria-based]]
+[[Top-down Bottom-up]]
+[[Mass cloning]]
+[[Animation]]
 
