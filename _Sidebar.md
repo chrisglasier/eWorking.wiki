@@ -10,9 +10,9 @@
 
 **Exercises**
 
-[[Way of working]]
-[[Criteria-based]]
-[[Top-down Bottom-up]]
-[[Mass cloning]]
+[[Way of working]] | 
+[[Criteria-based]] | 
+[[Top-down Bottom-up]] |
+[[Mass cloning]] |
 [[Animation]]
 
