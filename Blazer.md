@@ -2,7 +2,7 @@
 
 **Three dimensional characteristics of information**
 
-Blazers handle this by moving information into focus rather than layering it. The strip at the top holds selections that create trails from a big idea to its smallest parts - in the example: hotel to divan bed. Name links of the parent trail name are displayed in the left slider. The right slider either holds related aspects or a set of new name links for moving forward.
+Blazers handle this by moving information into focus rather than layering it. The strip at the top holds selections that create trails from a big idea to each of its smallest parts - in the example: a trail from hotel to divan bed. A highlighted name in the sliding trail shows the current selection in its hierarchy and, in the left slider, within a list of branch names. The right slider either holds related aspects or a set of new name links for progressing a new branch.
 
 **Menu**
 
