@@ -24,7 +24,7 @@ Another is for crosslinking. This device needs further development but consider 
 
 `"always-on-top": false` _- easier to use when reading wiki or creating code_
 		
-`"show": true`_ - needed to show any error messages prior to proper exception design_
+`"show": true` _- needed to show any error messages prior to proper exception design_
 
 `}`
 
