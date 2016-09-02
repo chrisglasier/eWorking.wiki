@@ -1,0 +1,1 @@
+This is a hybrid of alert and console.log, especially useful for tracking nameset manipulation without halting JavaScript execution. Results are openly displayed in a separate fully functional monitor. There are stringify, accumulate and sort options.
