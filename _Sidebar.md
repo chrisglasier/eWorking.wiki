@@ -10,10 +10,7 @@
 
 **Exercises**
 
-[[Way of working]] | 
-[[Criteria-based]] | 
-[[Top-down Bottom-up]] |
-[[Mass cloning]] |
+[[Automated modelling]] | 
 [[Animation]]
 
 **Development notes**
