@@ -20,7 +20,7 @@ If products are to be assembled to form a product combination like a bed then ea
 
 **Step four**
 
-The _nodesArray_ is reversed to pick up margins that have been set around products or product combinations or for object containers to accommodate walls, floors and other elements or regulatory requirements. Working from bottom up the object containers progressively expand to accommodate new dimensions.
+The _nodesArray_ is reversed to pick up margins that have been set around products or product combinations or for object containers to accommodate walls, floors and other elements or regulatory requirements. Working from bottom up the object containers progressively expand to accommodate new dimensions of the one before.
 
 **Step 5**
 
