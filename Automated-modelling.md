@@ -8,15 +8,15 @@ Secondly, I find it useful to think of building design like this. There is a net
 
 **Step one**
 
-The nameset has been assembled to identify one or two products each at the end of trails that lead back to the big idea (of a hotel in the example). Each trail determines the hierarchy of the 3D object containers the software will produce and help provide the means to automatically position them (much like html elements relatively positioned in a website). The first step is to analyse the nameset in this way, from top down, filtering out name types like "Groupings" that are included as administrative, semantic or navigational aids. The result is a _nodesArray_.
+The nameset has been assembled to identify one or two products each at the end of trails that lead back to the big idea (of a hotel in the example). Each trail determines the hierarchy of the 3D object containers the software will produce and help provide the means to automatically position them (much like html elements relatively positioned in a website). The first step is to analyse the nameset in this way, from top down, filtering out name types like "Groupings" that are included as administrative, semantic or navigational aids. The result is a _nodes_ array.
 
 **Step two**
 
-The _nodesArray_ determines the nesting of the digital objects that provide the interaction. (Adding an extra bed automatically increases the size of the whole building.) Only object containers for products such divan and headboard take up their dimensions.
+_Nodes_ determines the nesting of the digital objects that provide the interaction. (Adding an extra bed automatically increases the size of the whole building.) Only object containers for products such divan and headboard take up their dimensions.
 
 **Step three**
 
-The _nodesArray_ is reversed to pick up margins that have been set around products or for object containers to make provision for walls, floors and other elements or regulatory requirements yet to be finalised. Working from bottom up the object containers progressively expand to accommodate new dimensions of the one before.
+_NodesArray_ is reversed to pick up margins that have been set around products or for object containers to make provision for walls, floors and other elements or regulatory requirements yet to be finalised. Working from bottom up the object containers progressively expand to accommodate new dimensions of the one before.
 
 **Step four**
 
