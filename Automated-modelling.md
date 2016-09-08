@@ -16,7 +16,7 @@ _Nodes_ determines the nesting of the digital objects that provide the interacti
 
 **Step three**
 
-_NodesArray_ is reversed to pick up margins that have been set around products or for object containers to make provision for walls, floors and other elements or regulatory requirements yet to be finalised. Working from bottom up the object containers progressively expand to accommodate new dimensions of the one before.
+_Nodes_ is reversed to pick up margins that have been set around products or object containers to make provision for walls, floors and other elements or regulatory requirements yet to be finalised. Working from bottom up the object containers progressively expand to accommodate new dimensions of the one immediately below.
 
 **Step four**
 
