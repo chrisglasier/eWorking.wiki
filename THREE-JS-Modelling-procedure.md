@@ -1,0 +1,11 @@
+Currently `setModel(node)` is called whenever an `Assembly Type` name (actually its node) is selected in the trail. The monitor is closed and reopened to clear everything before restart. The function first calls `pairAssembler(node)`.
+
+`pairAssembler` (a shared blazer function) extracts and assembles an array called `pairs`, pairing each `Assembly Type` parent with its `Link` children. Children of `Grouping Type`s are attached to the nearest prior `Assembly Type`. For example, a bed, child of furniture, becomes child of Bedroom in this context. `pairs` relate to trails so that parent Floor 1 has branches that lead to each of its sixteen beds.
+
+`setModel` then calls `topDown(pairs)` to create the hierarchy of `THREE.Object3D`s, using the link children (each is also a parent). Where link children are of `Product Type` their models are set here. Currently parent objects are cloned without recursion; product meshes are not yet cloned.
+
+On completion `topDown` calls `bottomUp(pairs)`. `pairs` array is reversed so that the sizes of products, if known, can be used to start dimensioning from bottom up. At least one product must identified with a size to make a start. Proxy values may be used as nothing will be fixed until commitments have been made (e.g. approval or purchase). Container objects can then be sized depending on whether they are to be `floated left, back or down`.
+
+Container objects are then subjected to any required rotations, positioning for offset margins and resizing for margins generally. Finally, the child links are positioned in their parent object for resizing and sending to `ghosting`. This displays the white lines outlining the extremes of each object. These are similar to setting out lines used on sites, becoming redundant when spaces become defined by products.
+
+Finally `bottomUp` calls for a `bounding box helper` to return minimum and maximum xyz coordinates to resize the container object taking account of all of related 3D transformations. The last dimensions are used to set the scale. `setModel` then sets the center point and renders the scene.
